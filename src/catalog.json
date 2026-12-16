@@ -1,0 +1,859 @@
+[
+  {
+    "group": "Stars & clusters",
+    "name": "Sun",
+    "type": "",
+    "detail": "",
+    "file": null,
+    "style": "classic"
+  },
+  {
+    "group": "Solar System",
+    "name": "Mercury",
+    "type": "",
+    "detail": "",
+    "file": null,
+    "style": "classic"
+  },
+  {
+    "group": "Solar System",
+    "name": "Venus",
+    "type": "",
+    "detail": "",
+    "file": null,
+    "style": "classic"
+  },
+  {
+    "group": "Solar System",
+    "name": "Earth",
+    "type": "",
+    "detail": "",
+    "file": null,
+    "style": "classic"
+  },
+  {
+    "group": "Moons & dwarf planets",
+    "name": "Moon",
+    "type": "",
+    "detail": "",
+    "file": null,
+    "style": "classic"
+  },
+  {
+    "group": "Solar System",
+    "name": "Mars",
+    "type": "",
+    "detail": "",
+    "file": null,
+    "style": "classic"
+  },
+  {
+    "group": "Solar System",
+    "name": "Jupiter",
+    "type": "",
+    "detail": "",
+    "file": null,
+    "style": "classic"
+  },
+  {
+    "group": "Solar System",
+    "name": "Saturn",
+    "type": "",
+    "detail": "",
+    "file": null,
+    "style": "classic"
+  },
+  {
+    "group": "Solar System",
+    "name": "Uranus",
+    "type": "",
+    "detail": "",
+    "file": null,
+    "style": "classic"
+  },
+  {
+    "group": "Solar System",
+    "name": "Neptune",
+    "type": "",
+    "detail": "",
+    "file": null,
+    "style": "classic"
+  },
+  {
+    "group": "Nebulae",
+    "name": "Orion Nebula",
+    "type": "",
+    "detail": "",
+    "file": null,
+    "style": "classic"
+  },
+  {
+    "group": "Galaxies",
+    "name": "Andromeda",
+    "type": "",
+    "detail": "",
+    "file": null,
+    "style": "classic"
+  },
+  {
+    "group": "Extreme universe",
+    "name": "Sagittarius A*",
+    "type": "",
+    "detail": "",
+    "file": null,
+    "style": "classic"
+  },
+  {
+    "group": "Moons & dwarf planets",
+    "name": "Pluto",
+    "type": "Dwarf planet",
+    "detail": "Nitrogen ice forms the plains of Sputnik Planitia",
+    "file": "pluto",
+    "style": "moon",
+    "tone": 1
+  },
+  {
+    "group": "Moons & dwarf planets",
+    "name": "Ceres",
+    "type": "Dwarf planet",
+    "detail": "The largest object in the asteroid belt",
+    "file": "ceres",
+    "style": "moon",
+    "tone": 3.3
+  },
+  {
+    "group": "Moons & dwarf planets",
+    "name": "Charon",
+    "type": "Moon of Pluto",
+    "detail": "The largest of Pluto’s five moons",
+    "file": "charon",
+    "style": "moon",
+    "tone": 1.2
+  },
+  {
+    "group": "Moons & dwarf planets",
+    "name": "Io",
+    "type": "Moon of Jupiter",
+    "detail": "Volcanoes feed immense plumes of sulfur dioxide",
+    "file": "io",
+    "style": "moon",
+    "tone": 1
+  },
+  {
+    "group": "Moons & dwarf planets",
+    "name": "Europa",
+    "type": "Moon of Jupiter",
+    "detail": "A global ocean lies beneath an icy shell",
+    "file": "europa",
+    "style": "moon",
+    "tone": 1
+  },
+  {
+    "group": "Moons & dwarf planets",
+    "name": "Ganymede",
+    "type": "Moon of Jupiter",
+    "detail": "The largest moon in the Solar System",
+    "file": "ganymede",
+    "style": "moon",
+    "tone": 1.14
+  },
+  {
+    "group": "Moons & dwarf planets",
+    "name": "Callisto",
+    "type": "Moon of Jupiter",
+    "detail": "Ancient impacts cover much of its surface",
+    "file": "callisto",
+    "style": "moon",
+    "tone": 1.18
+  },
+  {
+    "group": "Moons & dwarf planets",
+    "name": "Titan",
+    "type": "Moon of Saturn",
+    "detail": "Methane rain feeds lakes and rivers",
+    "file": "titan-clouds",
+    "style": "moon",
+    "tone": 1
+  },
+  {
+    "group": "Moons & dwarf planets",
+    "name": "Enceladus",
+    "type": "Moon of Saturn",
+    "detail": "Plumes of water ice erupt near its south pole",
+    "file": "enceladus",
+    "style": "moon",
+    "tone": 0.92
+  },
+  {
+    "group": "Moons & dwarf planets",
+    "name": "Mimas",
+    "type": "Moon of Saturn",
+    "detail": "Herschel crater spans roughly a third of its diameter",
+    "file": "mimas",
+    "style": "moon",
+    "tone": 0.95
+  },
+  {
+    "group": "Moons & dwarf planets",
+    "name": "Tethys",
+    "type": "Moon of Saturn",
+    "detail": "Ithaca Chasma cuts across the ice",
+    "file": "tethys",
+    "style": "moon",
+    "tone": 1
+  },
+  {
+    "group": "Moons & dwarf planets",
+    "name": "Dione",
+    "type": "Moon of Saturn",
+    "detail": "Bright ice cliffs trace ancient fractures",
+    "file": "dione",
+    "style": "moon",
+    "tone": 1
+  },
+  {
+    "group": "Moons & dwarf planets",
+    "name": "Rhea",
+    "type": "Moon of Saturn",
+    "detail": "Saturn’s second-largest moon",
+    "file": "rhea",
+    "style": "moon",
+    "tone": 1
+  },
+  {
+    "group": "Moons & dwarf planets",
+    "name": "Iapetus",
+    "type": "Moon of Saturn",
+    "detail": "A dark hemisphere contrasts with bright ice",
+    "file": "iapetus",
+    "style": "moon",
+    "tone": 1
+  },
+  {
+    "group": "Moons & dwarf planets",
+    "name": "Miranda",
+    "type": "Moon of Uranus",
+    "detail": "Giant canyons cross a patchwork of terrain",
+    "file": "miranda",
+    "style": "moon",
+    "tone": 1
+  },
+  {
+    "group": "Moons & dwarf planets",
+    "name": "Ariel",
+    "type": "Moon of Uranus",
+    "detail": "Deep valleys cut through its crust",
+    "file": "ariel",
+    "style": "moon",
+    "tone": 1
+  },
+  {
+    "group": "Moons & dwarf planets",
+    "name": "Umbriel",
+    "type": "Moon of Uranus",
+    "detail": "A bright ring marks the floor of Wunda crater",
+    "file": "umbriel",
+    "style": "moon",
+    "tone": 1.42
+  },
+  {
+    "group": "Moons & dwarf planets",
+    "name": "Titania",
+    "type": "Moon of Uranus",
+    "detail": "The largest moon of Uranus",
+    "file": "titania",
+    "style": "moon",
+    "tone": 1.25
+  },
+  {
+    "group": "Moons & dwarf planets",
+    "name": "Oberon",
+    "type": "Moon of Uranus",
+    "detail": "The outermost of Uranus’s five major moons",
+    "file": "oberon",
+    "style": "moon",
+    "tone": 1.3
+  },
+  {
+    "group": "Moons & dwarf planets",
+    "name": "Triton",
+    "type": "Moon of Neptune",
+    "detail": "Its orbit runs against Neptune’s rotation",
+    "file": "triton",
+    "style": "moon",
+    "tone": 1
+  },
+  {
+    "group": "Exoplanets",
+    "name": "55 Cancri e",
+    "type": "Super-Earth  ·  Illustration",
+    "detail": "A year lasts less than 18 hours",
+    "file": "rocky",
+    "style": "exo",
+    "tint": [
+      1.9,
+      0.62,
+      0.32
+    ]
+  },
+  {
+    "group": "Exoplanets",
+    "name": "Kepler-16 b",
+    "type": "Gas giant  ·  Illustration",
+    "detail": "Orbits two stars",
+    "file": "exo-class1",
+    "style": "exo",
+    "tint": [
+      1.1,
+      1,
+      0.92
+    ]
+  },
+  {
+    "group": "Exoplanets",
+    "name": "TRAPPIST-1 e",
+    "type": "Rocky exoplanet  ·  Illustration",
+    "detail": "One of seven known worlds in its system",
+    "file": "rocky",
+    "style": "exo",
+    "tint": [
+      0.84,
+      1,
+      1.1
+    ]
+  },
+  {
+    "group": "Exoplanets",
+    "name": "HD 189733 b",
+    "type": "Hot Jupiter  ·  Illustration",
+    "detail": "Orbits its star in just over two days",
+    "file": "exo-class4",
+    "style": "exo",
+    "tint": [
+      1.1,
+      1.5,
+      2.1
+    ]
+  },
+  {
+    "group": "Exoplanets",
+    "name": "Kepler-22 b",
+    "type": "Exoplanet  ·  Illustration",
+    "detail": "Orbits in the habitable zone",
+    "file": "neptunelike",
+    "style": "exo",
+    "tint": [
+      0.52,
+      0.94,
+      0.93
+    ]
+  },
+  {
+    "group": "Exoplanets",
+    "name": "WASP-76 b",
+    "type": "Ultra-hot Jupiter  ·  Illustration",
+    "detail": "Iron may condense on the nightside",
+    "file": "exo-class5",
+    "style": "exo",
+    "tint": [
+      1.18,
+      0.82,
+      0.61
+    ]
+  },
+  {
+    "group": "Exoplanets",
+    "name": "51 Pegasi b",
+    "type": "Hot Jupiter  ·  Illustration",
+    "detail": "Orbits a Sun-like star in about four days",
+    "file": "exo-class3",
+    "style": "exo",
+    "tint": [
+      1.36,
+      1.12,
+      0.91
+    ]
+  },
+  {
+    "group": "Exoplanets",
+    "name": "TRAPPIST-1 h",
+    "type": "Rocky exoplanet  ·  Illustration",
+    "detail": "The outermost known planet of TRAPPIST-1",
+    "file": "icy",
+    "style": "exo",
+    "tint": [
+      0.76,
+      0.9,
+      1.12
+    ]
+  },
+  {
+    "group": "Exoplanets",
+    "name": "GJ 1214 b",
+    "type": "Sub-Neptune  ·  Illustration",
+    "detail": "A thick haze obscures the atmosphere",
+    "file": "venuslike",
+    "style": "exo",
+    "tint": [
+      1.23,
+      0.96,
+      0.72
+    ]
+  },
+  {
+    "group": "Exoplanets",
+    "name": "Kepler-47 c",
+    "type": "Circumbinary planet  ·  Illustration",
+    "detail": "One of three known planets orbiting a pair of stars",
+    "file": "exo-class2",
+    "style": "exo",
+    "tint": [
+      1.04,
+      0.91,
+      0.82
+    ]
+  },
+  {
+    "group": "Stars & clusters",
+    "name": "Betelgeuse",
+    "type": "Red supergiant  ·  Illustration",
+    "detail": "Orion’s bright reddish shoulder",
+    "file": "redgiant",
+    "style": "star",
+    "tint": [
+      1.35,
+      0.61,
+      0.33
+    ]
+  },
+  {
+    "group": "Stars & clusters",
+    "name": "Rigel",
+    "type": "Blue supergiant  ·  Illustration",
+    "detail": "A brilliant blue-white star in Orion",
+    "file": "bstar",
+    "style": "star",
+    "tint": [
+      0.55,
+      0.82,
+      1.22
+    ]
+  },
+  {
+    "group": "Stars & clusters",
+    "name": "Proxima Centauri",
+    "type": "Red dwarf  ·  Illustration",
+    "detail": "The closest star to the Sun",
+    "file": "mstar",
+    "style": "star",
+    "tint": [
+      1.34,
+      0.55,
+      0.28
+    ]
+  },
+  {
+    "group": "Stars & clusters",
+    "name": "Sirius B",
+    "type": "White dwarf  ·  Illustration",
+    "detail": "A dense stellar remnant orbiting Sirius A",
+    "file": "whitedwarf",
+    "style": "star",
+    "tint": [
+      0.78,
+      0.88,
+      1.04
+    ]
+  },
+  {
+    "group": "Stars & clusters",
+    "name": "Aldebaran",
+    "type": "Orange giant  ·  Illustration",
+    "detail": "The bright eye of Taurus",
+    "file": "kstar",
+    "style": "star",
+    "tint": [
+      1.1,
+      0.72,
+      0.37
+    ]
+  },
+  {
+    "group": "Galaxies",
+    "name": "Whirlpool Galaxy",
+    "type": "Spiral galaxy",
+    "detail": "Messier 51  ·  Interacting with NGC 5195",
+    "file": "n0.jpg",
+    "style": "photo",
+    "nasa": "PIA04230"
+  },
+  {
+    "group": "Galaxies",
+    "name": "Sombrero Galaxy",
+    "type": "Galaxy",
+    "detail": "Messier 104  ·  A wide dust lane crosses its core",
+    "file": "n1.jpg",
+    "style": "photo",
+    "nasa": "PIA15426"
+  },
+  {
+    "group": "Galaxies",
+    "name": "Pinwheel Galaxy",
+    "type": "Spiral galaxy",
+    "detail": "Messier 101  ·  Seen nearly face-on",
+    "file": "n2.jpg",
+    "style": "photo",
+    "nasa": "PIA14403"
+  },
+  {
+    "group": "Galaxies",
+    "name": "Cartwheel Galaxy",
+    "type": "Ring galaxy",
+    "detail": "A collision sent a wave of star formation outward",
+    "file": "n3.jpg",
+    "style": "photo",
+    "nasa": "PIA03296"
+  },
+  {
+    "group": "Galaxies",
+    "name": "Centaurus A",
+    "type": "Active galaxy",
+    "detail": "NGC 5128  ·  Home to a powerful radio source",
+    "file": "n6.jpg",
+    "style": "photo",
+    "nasa": "PIA07912"
+  },
+  {
+    "group": "Galaxies",
+    "name": "Triangulum Galaxy",
+    "type": "Spiral galaxy",
+    "detail": "Messier 33  ·  A member of the Local Group",
+    "file": "n7.jpg",
+    "style": "photo",
+    "nasa": "GSFC_20171208_Archive_e001913"
+  },
+  {
+    "group": "Galaxies",
+    "name": "Antennae Galaxies",
+    "type": "Merging galaxies",
+    "detail": "NGC 4038 and NGC 4039",
+    "file": "n9.jpg",
+    "style": "photo",
+    "nasa": "GSFC_20171208_Archive_e001327"
+  },
+  {
+    "group": "Galaxies",
+    "name": "Sculptor Galaxy",
+    "type": "Barred spiral",
+    "detail": "NGC 253  ·  A galaxy with intense star formation",
+    "file": "n11.jpg",
+    "style": "photo",
+    "nasa": "PIA17256"
+  },
+  {
+    "group": "Galaxies",
+    "name": "NGC 1300",
+    "type": "Barred spiral",
+    "detail": "Two arms extend from a central bar",
+    "file": "n12.jpg",
+    "style": "photo",
+    "nasa": "GSFC_20171208_Archive_e002154"
+  },
+  {
+    "group": "Galaxies",
+    "name": "Needle Galaxy",
+    "type": "Spiral galaxy",
+    "detail": "NGC 4565  ·  Viewed almost edge-on",
+    "file": "n13.jpg",
+    "style": "photo",
+    "nasa": "PIA17246"
+  },
+  {
+    "group": "Galaxies",
+    "name": "Cigar Galaxy",
+    "type": "Starburst galaxy",
+    "detail": "Messier 82  ·  Powerful winds carry gas into space",
+    "file": "n59.jpg",
+    "style": "photo",
+    "nasa": "PIA23010"
+  },
+  {
+    "group": "Nebulae",
+    "name": "Pillars of Creation",
+    "type": "Eagle Nebula",
+    "detail": "Columns of cold gas and dust shelter young stars",
+    "file": "n14.jpg",
+    "style": "photo",
+    "nasa": "GSFC_20171208_Archive_e000842"
+  },
+  {
+    "group": "Nebulae",
+    "name": "Horsehead Nebula",
+    "type": "Dark nebula",
+    "detail": "Barnard 33  ·  In the constellation Orion",
+    "file": "n15.jpg",
+    "style": "photo",
+    "nasa": "PIA04215"
+  },
+  {
+    "group": "Nebulae",
+    "name": "Cosmic Cliffs",
+    "type": "Carina Nebula",
+    "detail": "NGC 3324  ·  Radiation carves a star-forming cloud",
+    "file": "n17.jpg",
+    "style": "photo",
+    "nasa": "carina_nebula"
+  },
+  {
+    "group": "Nebulae",
+    "name": "Helix Nebula",
+    "type": "Planetary nebula",
+    "detail": "NGC 7293  ·  A white dwarf lights the gas",
+    "file": "n61.jpg",
+    "style": "photo",
+    "nasa": "PIA07902"
+  },
+  {
+    "group": "Nebulae",
+    "name": "Eagle Nebula",
+    "type": "Star-forming region",
+    "detail": "Messier 16  ·  Home of the Pillars of Creation",
+    "file": "n20.jpg",
+    "style": "photo",
+    "nasa": "PIA25433"
+  },
+  {
+    "group": "Nebulae",
+    "name": "Twin Jet Nebula",
+    "type": "Bipolar nebula",
+    "detail": "A binary system lies between two glowing lobes",
+    "file": "n21.jpg",
+    "style": "photo",
+    "nasa": "GSFC_20171208_Archive_e000637"
+  },
+  {
+    "group": "Nebulae",
+    "name": "Tarantula Nebula",
+    "type": "Stellar nursery",
+    "detail": "30 Doradus  ·  In the Large Magellanic Cloud",
+    "file": "n22.jpg",
+    "style": "photo",
+    "nasa": "PIA14415"
+  },
+  {
+    "group": "Nebulae",
+    "name": "Ring Nebula",
+    "type": "Planetary nebula",
+    "detail": "Messier 57  ·  A dying star shed its outer layers",
+    "file": "n23.jpg",
+    "style": "photo",
+    "nasa": "GSFC_20171208_Archive_e001464"
+  },
+  {
+    "group": "Nebulae",
+    "name": "Lagoon Nebula",
+    "type": "Emission nebula",
+    "detail": "Messier 8  ·  A stellar nursery in Sagittarius",
+    "file": "n24.jpg",
+    "style": "photo",
+    "nasa": "GSFC_20171208_Archive_e001955"
+  },
+  {
+    "group": "Nebulae",
+    "name": "Carina Nebula",
+    "type": "Stellar nursery",
+    "detail": "South Pillar region  ·  Infrared view",
+    "file": "n25.jpg",
+    "style": "photo",
+    "nasa": "PIA03515"
+  },
+  {
+    "group": "Nebulae",
+    "name": "Veil Nebula",
+    "type": "Supernova remnant",
+    "detail": "Filaments trace the shock of an exploded star",
+    "file": "n27.jpg",
+    "style": "photo",
+    "nasa": "GSFC_20171208_Archive_e000607"
+  },
+  {
+    "group": "Nebulae",
+    "name": "Bubble Nebula",
+    "type": "Emission nebula",
+    "detail": "NGC 7635  ·  A stellar wind shapes the bubble",
+    "file": "n28.jpg",
+    "style": "photo",
+    "nasa": "GSFC_20171208_Archive_e000382"
+  },
+  {
+    "group": "Nebulae",
+    "name": "NGC 346",
+    "type": "Star-forming region",
+    "detail": "In the Small Magellanic Cloud",
+    "file": "n47.jpg",
+    "style": "photo",
+    "nasa": "PIA11227"
+  },
+  {
+    "group": "Nebulae",
+    "name": "Butterfly Nebula",
+    "type": "Planetary nebula",
+    "detail": "NGC 6302  ·  Hot gas streams into two lobes",
+    "file": "n52.jpg",
+    "style": "photo",
+    "nasa": "GSFC_20171208_Archive_e002086"
+  },
+  {
+    "group": "Nebulae",
+    "name": "ESO 456-67",
+    "type": "Planetary nebula",
+    "detail": "Glowing shells of gas surround a fading star",
+    "file": "n72.jpg",
+    "style": "photo",
+    "nasa": "GSFC_20171208_Archive_e001540"
+  },
+  {
+    "group": "Stars & clusters",
+    "name": "Eta Carinae",
+    "type": "Massive binary",
+    "detail": "The Homunculus Nebula surrounds this stellar pair",
+    "file": "n30.jpg",
+    "style": "photo",
+    "nasa": "PIA20294"
+  },
+  {
+    "group": "Stars & clusters",
+    "name": "V838 Monocerotis",
+    "type": "Light echo",
+    "detail": "Light from an outburst illuminates distant dust",
+    "file": "n29.jpg",
+    "style": "photo",
+    "nasa": "GSFC_20171208_Archive_e002156"
+  },
+  {
+    "group": "Stars & clusters",
+    "name": "Alpha Centauri",
+    "type": "Binary stars",
+    "detail": "Alpha Centauri A and B orbit one another",
+    "file": "n32.jpg",
+    "style": "photo",
+    "nasa": "GSFC_20171208_Archive_e000214"
+  },
+  {
+    "group": "Stars & clusters",
+    "name": "Pleiades",
+    "type": "Open cluster",
+    "detail": "Messier 45  ·  The Seven Sisters in infrared",
+    "file": "n34.jpg",
+    "style": "photo",
+    "nasa": "PIA09262"
+  },
+  {
+    "group": "Stars & clusters",
+    "name": "Omega Centauri",
+    "type": "Globular cluster",
+    "detail": "NGC 5139  ·  Millions of stars bound by gravity",
+    "file": "n35.jpg",
+    "style": "photo",
+    "nasa": "PIA13125"
+  },
+  {
+    "group": "Stars & clusters",
+    "name": "Westerlund 2",
+    "type": "Young star cluster",
+    "detail": "Massive stars illuminate Gum 29",
+    "file": "n36.jpg",
+    "style": "photo",
+    "nasa": "GSFC_20171208_Archive_e000742"
+  },
+  {
+    "group": "Stars & clusters",
+    "name": "Wolf–Rayet 140",
+    "type": "Binary stars",
+    "detail": "Colliding winds create nested shells of dust",
+    "file": "n44.jpg",
+    "style": "photo",
+    "nasa": "PIA25432"
+  },
+  {
+    "group": "Stars & clusters",
+    "name": "NGC 3603",
+    "type": "Young star cluster",
+    "detail": "A concentration of massive stars in the Milky Way",
+    "file": "n48.jpg",
+    "style": "photo",
+    "nasa": "GSFC_20171208_Archive_e002049"
+  },
+  {
+    "group": "Extreme universe",
+    "name": "Crab Nebula",
+    "type": "Supernova remnant",
+    "detail": "Light from the explosion reached Earth in 1054",
+    "file": "n19.jpg",
+    "style": "photo",
+    "nasa": "PIA03606"
+  },
+  {
+    "group": "Extreme universe",
+    "name": "Cassiopeia A",
+    "type": "Supernova remnant",
+    "detail": "Expanding debris surrounds a neutron star",
+    "file": "n37.jpg",
+    "style": "photo",
+    "nasa": "PIA03519"
+  },
+  {
+    "group": "Extreme universe",
+    "name": "Kepler’s Supernova",
+    "type": "Supernova remnant",
+    "detail": "The explosion was seen from Earth in 1604",
+    "file": "n38.jpg",
+    "style": "photo",
+    "nasa": "PIA06907"
+  },
+  {
+    "group": "Extreme universe",
+    "name": "Tycho’s Supernova",
+    "type": "Supernova remnant",
+    "detail": "SN 1572  ·  A white dwarf exploded",
+    "file": "n39.jpg",
+    "style": "photo",
+    "nasa": "PIA11435"
+  },
+  {
+    "group": "Extreme universe",
+    "name": "Pandora’s Cluster",
+    "type": "Gravitational lens",
+    "detail": "Abell 2744  ·  Gravity bends light from distant galaxies",
+    "file": "n45.jpg",
+    "style": "photo",
+    "nasa": "PIA17569"
+  },
+  {
+    "group": "Extreme universe",
+    "name": "Perseus Cluster",
+    "type": "Galaxy cluster",
+    "detail": "X-rays reveal hot gas between galaxies",
+    "file": "n46.jpg",
+    "style": "photo",
+    "nasa": "GSFC_20171208_Archive_e000078"
+  },
+  {
+    "group": "Extreme universe",
+    "name": "Jellyfish Nebula",
+    "type": "Supernova remnant",
+    "detail": "IC 443  ·  A shock wave meets a molecular cloud",
+    "file": "n50.jpg",
+    "style": "photo",
+    "nasa": "PIA13449"
+  },
+  {
+    "group": "Extreme universe",
+    "name": "Neutron Star Merger",
+    "type": "Simulation",
+    "detail": "Two compact stellar remnants collide",
+    "file": "n42.jpg",
+    "style": "photo",
+    "nasa": "GSFC_20171208_Archive_e001099"
+  }
+]

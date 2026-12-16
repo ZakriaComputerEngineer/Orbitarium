@@ -1,0 +1,13 @@
+/dist/
+/sdk/
+*.zip
+*.env*
+*.log
+*.lnk
+*.exe
+*.dll
+Profile/
+last-pair.txt
+schedule-test.txt
+.DS_Store
+Thumbs.db

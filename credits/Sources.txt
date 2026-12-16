@@ -1,0 +1,316 @@
+Orbitarium Universe • Local source guide
+
+Solar System Scope — https://www.solarsystemscope.com/textures/ CC BY 4.0. Maps rendered with custom lighting.
+
+NASA SVS 13326 — Jeremy Schnittman / NASA Goddard. Disk illustration, not a photograph of Sagittarius A*.
+
+NASA images PIA01322, PIA04921 — Orion and Andromeda.
+
+New maps — https://github.com/CelestiaProject/CelestiaContent/tree/master/textures
+
+See Celestia.txt and the accompanying .license files for full credits. Surface maps include reconstructed regions. Exoplanets and stellar surfaces are illustrative. Rotation speeds are accelerated.
+
+https://creativecommons.org/licenses/by/4.0/
+
+https://creativecommons.org/licenses/by-sa/4.0/
+
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+Pluto — pluto.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2018 Askaniy Anpilogov
+
+SPDX-License-Identifier: CC-BY-NC-SA-3.0
+
+
+Ceres — ceres.jpg (rendered with shader lighting and color adjustments)
+See Celestia.txt
+
+Charon — charon.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2018 Askaniy Anpilogov
+
+SPDX-License-Identifier: CC-BY-NC-SA-3.0
+
+
+Io — io.png (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2024-2025 ItzImcool
+SPDX-FileCopyrightText: NASA/JPL-Caltech/ASI/USGS
+SPDX-FileCopyrightText: NASA / JPL / SwRI / MSSS / Gerald Eichstädt / Jason Perry / John Rogers
+SPDX-FileCopyrightText: 2026 AstroChara
+
+SPDX-License-Identifier: CC-BY-4.0
+
+
+Europa — europa.jpg (rendered with shader lighting and color adjustments)
+See Celestia.txt
+
+Ganymede — ganymede.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2019 Askaniy Anpilogov
+SPDX-FileCopyrightText: NASA/JPL-Caltech/ASI/USGS
+SPDX-FileCopyrightText: NASA/JPL-Caltech/Björn Jónsson
+SPDX-FileCopyrightText: NASA/JPL-Caltech/SwRI/MSSS/Brian Swift
+
+SPDX-License-Identifier: CC-BY-3.0
+
+
+Callisto — callisto.jpg (rendered with shader lighting and color adjustments)
+See Celestia.txt
+
+Titan — titan-clouds.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: Gordan Ugarković
+SPDX-FileCopyrightText: Kevin M. Gill
+SPDX-FileCopyrightText: 2025 ShadowDragon777
+SPDX-FileCopyrightText: 2026 AstroChara
+
+SPDX-License-Identifier: CC-BY-4.0
+
+
+Enceladus — enceladus.jpg (rendered with shader lighting and color adjustments)
+See Celestia.txt
+
+Mimas — mimas.jpg (rendered with shader lighting and color adjustments)
+See Celestia.txt
+
+Tethys — tethys.jpg (rendered with shader lighting and color adjustments)
+See Celestia.txt
+
+Dione — dione.jpg (rendered with shader lighting and color adjustments)
+See Celestia.txt
+
+Rhea — rhea.jpg (rendered with shader lighting and color adjustments)
+See Celestia.txt
+
+Iapetus — iapetus.jpg (rendered with shader lighting and color adjustments)
+See Celestia.txt
+
+Miranda — miranda.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2025-2026 ItzImcool
+SPDX-FileCopyrightText: 2020 Paul Schenk
+SPDX-FileCopyrightText: NASA / JPL / Ted Stryk
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+
+
+Ariel — ariel.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2024-2026 ItzImcool
+SPDX-FileCopyrightText: 2020 Paul Schenk
+SPDX-FileCopyrightText: NASA / JPL / Ted Stryk
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+
+
+Umbriel — umbriel.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2025-2026 ItzImcool
+SPDX-FileCopyrightText: 2020 Paul Schenk
+SPDX-FileCopyrightText: 2006 Phil Stooke
+SPDX-FileCopyrightText: NASA / JPL / Ted Stryk
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+
+
+Titania — titania.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2025-2026 ItzImcool
+SPDX-FileCopyrightText: 2020 Paul Schenk
+SPDX-FileCopyrightText: NASA / JPL / Ted Stryk
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+
+
+Oberon — oberon.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2025-2026 ItzImcool
+SPDX-FileCopyrightText: 2020 Paul Schenk
+SPDX-FileCopyrightText: NASA / JPL / Ted Stryk
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+
+
+Triton — triton.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2018 Askaniy Anpilogov
+SPDX-FileCopyrightText: NASA/JPL-Caltech/ASI/USGS
+
+SPDX-License-Identifier: CC-BY-3.0
+
+
+55 Cancri e — rocky.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2025 cubicApocalypse
+
+SPDX-License-Identifier: CC-BY-4.0
+
+
+Kepler-16 b — exo-class1.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2024 cubicApocalypse
+
+SPDX-License-Identifier: CC-BY-4.0
+
+
+TRAPPIST-1 e — rocky.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2025 cubicApocalypse
+
+SPDX-License-Identifier: CC-BY-4.0
+
+
+HD 189733 b — exo-class4.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2024 cubicApocalypse
+
+SPDX-License-Identifier: CC-BY-4.0
+
+
+Kepler-22 b — neptunelike.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2024 cubicApocalypse
+
+SPDX-License-Identifier: CC-BY-4.0
+
+
+WASP-76 b — exo-class5.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2021 cubicApocalypse
+
+SPDX-License-Identifier: CC-BY-4.0
+
+
+51 Pegasi b — exo-class3.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2024 cubicApocalypse
+
+SPDX-License-Identifier: CC-BY-4.0
+
+
+TRAPPIST-1 h — icy.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2024 cubicApocalypse
+
+SPDX-License-Identifier: CC-BY-4.0
+
+
+GJ 1214 b — venuslike.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2021 cubicApocalypse
+
+SPDX-License-Identifier: CC-BY-4.0
+
+
+Kepler-47 c — exo-class2.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2024 cubicApocalypse
+
+SPDX-License-Identifier: CC-BY-4.0
+
+
+Betelgeuse — redgiant.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2026 MrSpace43
+SPDX-FileCopyrightText: 2026 AstroChara
+SPDX-FileCopyrightText: NSO/AURA/NSF
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+
+
+Rigel — bstar.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2022 MrSpace43
+SPDX-FileCopyrightText: 2026 AstroChara
+SPDX-FileCopyrightText: NASA/SDO
+SPDX-FileCopyrightText: AIA, EVE, and HMI science teams
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+
+
+Proxima Centauri — mstar.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2025 Askaniy Anpilogov
+
+SPDX-License-Identifier: CC-BY-3.0
+
+
+Sirius B — whitedwarf.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2022 MrSpace43
+SPDX-FileCopyrightText: 2026 AstroChara
+SPDX-FileCopyrightText: NASA/SDO
+SPDX-FileCopyrightText: AIA, EVE, and HMI science teams
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+
+
+Aldebaran — kstar.jpg (rendered with shader lighting and color adjustments)
+SPDX-FileCopyrightText: 2022 MrSpace43
+SPDX-FileCopyrightText: 2026 AstroChara
+SPDX-FileCopyrightText: NASA/SDO
+SPDX-FileCopyrightText: AIA, EVE, and HMI science teams
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+
+
+Whirlpool Galaxy — https://images.nasa.gov/details/PIA04230 — Whirlpool Galaxy — JPL
+
+Sombrero Galaxy — https://images.nasa.gov/details/PIA15426 — The Sombrero Galaxy Split Personality — JPL
+
+Pinwheel Galaxy — https://images.nasa.gov/details/PIA14403 — M 101: The Pinwheel Galaxy — JPL
+
+Cartwheel Galaxy — https://images.nasa.gov/details/PIA03296 — A Stellar Ripple — JPL
+
+Centaurus A — https://images.nasa.gov/details/PIA07912 — NGC 5128 Centaurus-A — JPL
+
+Triangulum Galaxy — https://images.nasa.gov/details/GSFC_20171208_Archive_e001913 — The Triangulum — GSFC
+
+Antennae Galaxies — https://images.nasa.gov/details/GSFC_20171208_Archive_e001327 — NASA Hubble Sees Sparring Antennae Galaxies — GSFC
+
+Sculptor Galaxy — https://images.nasa.gov/details/PIA17256 — The Barred Sculptor Galaxy — JPL
+
+NGC 1300 — https://images.nasa.gov/details/GSFC_20171208_Archive_e002154 — Barred Spiral Galaxy — GSFC
+
+Needle Galaxy — https://images.nasa.gov/details/PIA17246 — Galaxy Pencil-Thin Profile — JPL
+
+Cigar Galaxy — https://images.nasa.gov/details/PIA23010 — The Cigar Galaxy's Magnetic Field — JPL
+
+Pillars of Creation — https://images.nasa.gov/details/GSFC_20171208_Archive_e000842 — Hubble Goes High Def to Revisit the Iconic 'Pillars of Creation' — GSFC
+
+Horsehead Nebula — https://images.nasa.gov/details/PIA04215 — Horsehead Nebula — JPL
+
+Cosmic Cliffs — https://images.nasa.gov/details/carina_nebula — James Webb Space Telescope NIRCam Image of the “Cosmic Cliffs” in Carina Nebula — NASA ESA CSA STScI
+
+Helix Nebula — https://images.nasa.gov/details/PIA07902 — Planetary Nebula NGC 7293 also Known as the Helix Nebula — JPL
+
+Eagle Nebula — https://images.nasa.gov/details/PIA25433 — The Eagle Nebula Observed by WISE — JPL
+
+Twin Jet Nebula — https://images.nasa.gov/details/GSFC_20171208_Archive_e000637 — Hubble Sees the Wings of a Butterfly: The Twin Jet Nebula — GSFC
+
+Tarantula Nebula — https://images.nasa.gov/details/PIA14415 — A New View of the Tarantula Nebula — JPL
+
+Ring Nebula — https://images.nasa.gov/details/GSFC_20171208_Archive_e001464 — Hubble reveals the Ring Nebula’s true shape — GSFC
+
+Lagoon Nebula — https://images.nasa.gov/details/GSFC_20171208_Archive_e001955 — Hubble reveals heart of Lagoon Nebula — GSFC
+
+Carina Nebula — https://images.nasa.gov/details/PIA03515 — All Pillars Point to Eta — JPL
+
+Veil Nebula — https://images.nasa.gov/details/GSFC_20171208_Archive_e000607 — Hubble Zooms in on Shrapnel from an Exploded Star — GSFC
+
+Bubble Nebula — https://images.nasa.gov/details/GSFC_20171208_Archive_e000382 — Hubble Sees a Star ‘Inflating’ a Giant Bubble — GSFC
+
+NGC 346 — https://images.nasa.gov/details/PIA11227 — Stellar Work of Art — JPL
+
+Butterfly Nebula — https://images.nasa.gov/details/GSFC_20171208_Archive_e002086 — Dying Star Shrouded by a Blanket of Hailstones Forms the Bug Nebula — GSFC
+
+ESO 456-67 — https://images.nasa.gov/details/GSFC_20171208_Archive_e001540 — Hubble Observes Glowing, Fiery Shells of Gas — GSFC
+
+Eta Carinae — https://images.nasa.gov/details/PIA20294 — WFPC2 Image of the Variable Star Eta Carinae — JPL
+
+V838 Monocerotis — https://images.nasa.gov/details/GSFC_20171208_Archive_e002156 — Light Echo — GSFC
+
+Alpha Centauri — https://images.nasa.gov/details/GSFC_20171208_Archive_e000214 — Hubble's Best Image of Alpha Centauri A and B — GSFC
+
+Pleiades — https://images.nasa.gov/details/PIA09262 — Pink Pleiades — JPL
+
+Omega Centauri — https://images.nasa.gov/details/PIA13125 — Omega Centauri — JPL
+
+Westerlund 2 — https://images.nasa.gov/details/GSFC_20171208_Archive_e000742 — Hubble Space Telescope Celebrates 25 Years of Unveiling the Universe — GSFC
+
+Wolf–Rayet 140 — https://images.nasa.gov/details/PIA25432 — Dust Rings in the Wolf-Rayet 140 System — JPL
+
+NGC 3603 — https://images.nasa.gov/details/GSFC_20171208_Archive_e002049 — Starburst Cluster Shows Celestial Fireworks — GSFC
+
+Crab Nebula — https://images.nasa.gov/details/PIA03606 — Most Detailed Image of the Crab Nebula — JPL
+
+Cassiopeia A — https://images.nasa.gov/details/PIA03519 — Cassiopeia A: Death Becomes Her — JPL
+
+Kepler’s Supernova — https://images.nasa.gov/details/PIA06907 — Three Great Eyes on Kepler Supernova   Remnant — JPL
+
+Tycho’s Supernova — https://images.nasa.gov/details/PIA11435 — Vivid View of Tycho Supernova Remnant — JPL
+
+Pandora’s Cluster — https://images.nasa.gov/details/PIA17569 — Hubble Frontier Field Abell 2744 — JPL
+
+Perseus Cluster — https://images.nasa.gov/details/GSFC_20171208_Archive_e000078 — Gigantic Wave Discovered in Perseus Galaxy Cluster — GSFC
+
+Jellyfish Nebula — https://images.nasa.gov/details/PIA13449 — An Explosion of Infrared Color — JPL
+
+Neutron Star Merger — https://images.nasa.gov/details/GSFC_20171208_Archive_e001099 — Neutron Stars Rip Each Other Apart to Form Black Hole — GSFC
