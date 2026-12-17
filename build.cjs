@@ -26,7 +26,10 @@ for (const [i, scene] of catalog.entries()) {
   }
   if (scene.style === 'photo') {
     if (!/^n\d+\.jpg$/.test(scene.file)) throw Error('Unexpected photo path')
-    fs.copyFileSync('media/'+scene.file,path.join(dest,scene.file))
+    // file:// images cannot be uploaded directly to WebGL. Supply local JPEG data like the planet maps.
+    const key = 'plate_' + scene.file
+    const uri = 'data:image/jpeg;base64,' + fs.readFileSync('media/' + scene.file).toString('base64')
+    write('universe/maps/' + key + '.js', 'supply(' + JSON.stringify(key) + ',' + JSON.stringify(uri) + ')')
   }
 }
 const inline = value => JSON.stringify(value).replace(/</g,'\\u003c')

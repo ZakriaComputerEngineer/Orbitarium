@@ -1,16 +1,20 @@
 # Orbitarium
 
-A Windows live wallpaper engine with **90 destinations**, a separate 3D browser explorer, and 90 still wallpapers at 3840 × 2160. Earth turns under a fixed caption, Saturn's rings drift through the frame, and a new pair of destinations appears every 15 minutes on a two-monitor setup.
+A Windows live wallpaper engine with **90 animated destinations**, a separate 3D browser explorer, and 90 still wallpapers at 3840 × 2160. Earth turns under a fixed caption, Saturn's rings drift through the frame, and a new pair of destinations appears every 15 minutes on a two-monitor setup.
 
 **[Download Orbitarium for Windows x64](https://github.com/ZakriaComputerEngineer/Orbitarium/releases/latest/download/Orbitarium-Windows-x64.zip)** · [Releases and checksums](https://github.com/ZakriaComputerEngineer/Orbitarium/releases/latest) · [Browse the 4K images](media/Lock)
 
 ![Earth, Cosmic Cliffs, Saturn, Io, Triangulum and the Cassiopeia A remnant](docs/gallery.jpg)
 
-## New in 1.1.0
+## New in 1.2.0
+
+Every live wallpaper now moves. Try Proxima Centauri for a rotating red dwarf with a glowing arc, then switch to the Whirlpool Galaxy or Jellyfish Nebula for a slow camera glide. The foreground stars drift independently while the caption stays fixed. The guide distinguishes modeled rotation from camera movement over still imagery.
+
+## Spacecraft and weather
 
 Watch auroras and lightning over Earth, wind bands on Jupiter, dust on Mars and volcanic glows on Io. Look for the ISS and Hubble over Earth, Juno at Jupiter and Cassini at Saturn. The live wallpaper includes [11 NASA spacecraft models](credits/Spacecraft.txt) across 27 scenes, plus nearby moons. One spacecraft passes at a time, with quiet gaps. Timing, scale and paths are illustrative and include historical missions. All models load offline.
 
-**Upgrading from 1.0.0?** Exit Orbitarium from the tray, extract the new ZIP into a fresh folder and launch the new executable. Update any Startup shortcut to point to it.
+**Upgrading from an earlier version?** Exit Orbitarium from the tray, extract the new ZIP into a fresh folder and launch the new executable. Update any Startup shortcut to point to it.
 
 ## Start in three steps
 
@@ -36,7 +40,7 @@ The app opens behind the icons. There is no setup wizard, account, token, subscr
 | Match lock screen to main display | Optional for the current session. Windows receives a still image, which can remain after exit |
 | Exit to static slideshow | Close Orbitarium and reveal your existing Windows background |
 
-**41 destinations move.** The Sun has animated plasma and prominences. Gas flows around the shadow of Sagittarius A*. The eight planets, moons, dwarf planets, and illustrated exoplanets rotate. The other 49 scenes, including other stars, galaxies, and nebulae, stay still. Motion and viewing angles are artistic. The shuffle uses different scenes on separate displays, favors rotating worlds at startup and wake, and avoids repeats until the pool is exhausted during normal playback.
+**46 scenes have animated subjects** including stars, planets, moons and the accretion disk around Sagittarius A*. The other **44 use simulated camera motion** over deep-space imagery. These are artistic views. The separate 4K wallpapers and Windows lock screen remain still. The shuffle uses different scenes on separate displays, favors rotating worlds at startup and wake, and avoids repeats until the pool is exhausted during normal playback.
 
 ### Start automatically, if you want
 

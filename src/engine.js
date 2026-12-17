@@ -330,13 +330,13 @@ let current=3,body,moon,keys={},speed=0,pointer=null,mouse=new T.Vector2(5,5),ra
 camera.rotation.order='YXZ'
 
 const cap=el('cap'),ctx=cap.getContext('2d'),send=s=>window.chrome?.webview?.postMessage(s)
-const moving=i=>i>=0&&(i===12||i<10||['moon','exo'].includes(catalog[i].style))
+const moving=i=>i>=0&&i<catalog.length
 let paused=false,angle=0,origin,base,stamp=0,frames=0,last=0,rate=1,token=0,portrait=null,waiting=true
 function size(){
 let i=current,entry=catalog[i]
 renderer.setPixelRatio(Math.min(devicePixelRatio,3840/innerWidth))
 renderer.setSize(innerWidth,innerHeight)
-if(entry.style==='photo'){drawLabel(i);return}
+
 let [x,y,z,lon,tilt]=[
 [.73,.68,1.67,-1,.14],[.65,.32,1.78,-2.7,.4],[.59,.69,1.8,-.4,-.42],[.625,.295,1.594,-4.415,-.16],[.635,.238,1.67,-1.63,.18],[.665,.53,1.68,-.43,.37],[.626,.3,1.63,-.57,-.23],[.657,.36,2.38,-1.32,.27],[.64,.26,1.73,-2,1.25],[.69,.65,1.66,-1.8,-.34],[.61,.43,2.15,0,0],[.59,.46,2.52,0,0],[.59,.41,4,0,0]][i]||[.643+.034*Math.sin(i*7),.435+.17*Math.cos(i*3),1.68+.09*Math.sin(i*4),-1.6+i*.82,.37*Math.sin(i*8)]
 let w=innerWidth,h=innerHeight
@@ -353,23 +353,34 @@ sky.rotation.y=i*.7
 origin={x,y,z};base=body.quaternion.clone()
 drawLabel(i)
 }
+// Camera travels over the original plate. Only the foreground stars move independently.
+function plate(pic,i){
+ const t=cache.plate=new T.Texture(pic)
+ t.needsUpdate=true
+ const w=pic.naturalWidth,h=pic.naturalHeight
+ let k=Math.min(.97/w,1.19*9/16/h),cx=.604
+ if(w*k<.66){k*=1.16;cx=.62}
+ const m=mesh(new T.PlaneGeometry(2,2),shader({photo:t,sim:0,
+   extent:new T.Vector2(w*k,h*k*16/9),center:cx,phase:i*2.4,
+   roll:i<59?.043:.014},`
+ uniform sampler2D photo;
+ uniform vec2 extent;
+ uniform float sim,center,phase,roll;
+ void main(){
+   float v=sim*.048+phase;
+   float zoom=1.09+.072*sin(v);
+   float r=roll*sin(.84*v);
+   vec2 xy=(u-vec2(center,.5)-vec2(.026*sin(v*1.2),.035*cos(v*.93)))*vec2(1.77778,1.);
+   vec2 uvp=.5+mat2(cos(r),sin(r),-sin(r),cos(r))*xy/(extent*vec2(1.77778,1.)*zoom);
+   vec2 edge=smoothstep(vec2(0.),vec2(.16),min(uvp,1.-uvp));
+   gl_FragColor=vec4(texture2D(photo,uvp).rgb,edge.x*edge.y);
+ }`,{vertexShader:'varying vec2 u; varying vec3 n,p;void main(){n=normal;p=position;u=uv;gl_Position=vec4(position.xy,0.,1.);}',transparent:true,depthWrite:false,depthTest:false}),group)
+ m.frustumCulled=false;m.renderOrder=-1
+ return m
+}
 function drawLabel(i){
 const o=catalog[i]
 let w=3840,h=2160;cap.width=w;cap.height=h
-if(portrait){
-let iw=portrait.naturalWidth,ih=portrait.naturalHeight
-let scale=Math.min(w*.97/iw,h*1.19/ih),dw=iw*scale,dh=ih*scale
-let x=w*.604-dw/2,y=(h-dh)/2
-if(dw<w*.66){dw*=1.16;dh*=1.16;x=w*.62-dw/2;y=(h-dh)/2}
-ctx.save()
-ctx.drawImage(portrait,x,y,dw,dh)
-ctx.globalCompositeOperation='destination-in'
-for(let g of [ctx.createLinearGradient(x,0,x+dw,0),ctx.createLinearGradient(0,y,0,y+dh)]){
-g.addColorStop(0,'transparent');g.addColorStop(.17,'black');g.addColorStop(.86,'black');g.addColorStop(1,'transparent')
-ctx.fillStyle=g;ctx.fillRect(0,0,w,h)
-}
-ctx.restore()
-}
 let fade=ctx.createLinearGradient(0,0,0,h);fade.addColorStop(0,"#02051035");fade.addColorStop(.22,"#02051000");fade.addColorStop(.66,"#02051000");fade.addColorStop(1,"#02051095");ctx.fillStyle=fade;ctx.fillRect(0,0,w,h)
 let grad=ctx.createRadialGradient(200,1500,0,200,1500,1450);grad.addColorStop(0,'rgba(0,4,12,.84)');grad.addColorStop(1,'rgba(0,4,12,0)');ctx.fillStyle=grad;ctx.fillRect(0,0,w,h)
 let [name,type,r]=worlds[i]||[o.name,o.type,0],detail=o.detail||(r?'Mean radius   '+r.toLocaleString('en-US')+' km':['~1,500 light-years away','~2.5 million light-years away','Illustration  ·  NASA disk model'][i-10])
@@ -394,7 +405,16 @@ void main(){
 vec3 N=normalize(n),V=normalize(cameraPosition-p),L=normalize(vec3(-.83,.68,.26));
 float d=dot(N,L),a=max(dot(N,V),0.),rim=pow(1.-a,3.);
 vec3 c=texture2D(day,u).rgb;
-if(star){c=clamp((c-.65)*1.38+.57,0.,1.);gl_FragColor=vec4(c*tint*(.65+.47*sqrt(a)),1.);return;}
+if(star){
+ vec2 q=u*(kind==43?vec2(6.,3.):vec2(18.,9.));
+ vec2 drift=texture2D(noiseMap,q+vec2(.012,-.008)*sim).rg-.5;
+ float gran=texture2D(noiseMap,q*4.+drift*.35+vec2(0.,sim*.025)).r;
+ float heat=(gran-.5)*.28+drift.x*.29;
+ c=clamp((c-.65)*1.38+.57+heat*(kind==46?.27:1.),.02,1.);
+ vec3 rgb=c*tint*(.65+.47*sqrt(a));
+ rgb+=vec3(.31,.37,.43)*smoothstep(.77,1.,c.r)*max(0.,heat)*2.;
+ gl_FragColor=vec4(rgb,1.);return;
+}
 float sun=smoothstep(-.16,.18,d);
 c=clamp((c*power-.56)*1.19+.54,.04,1.);
 vec3 base=c*tint*(.056+sun*(.39+.69*sqrt(max(d,0.))));
@@ -413,7 +433,23 @@ if(hot)base+=vec3(1.,.25,.02)*pow(smoothstep(.28,.59,c.r),3.)*(1.-sun*.55);
 gl_FragColor=vec4(base,1.);
 }`),group)
 if(star){
-let glow=mesh(globe,shader({color:new V(...tint)},`uniform vec3 color;void main(){float r=length(cross(p,normalize(cameraPosition-p)));gl_FragColor=vec4(color,exp(-max(0.,r-1.)*15.)*.71);}`,{transparent:true,side:T.BackSide,depthWrite:false,blending:T.AdditiveBlending}),group)
+let glow=mesh(globe,shader({color:new V(...tint),noiseMap:solarNoise,sim:0,activeStar:i===45},`
+uniform vec3 color;uniform sampler2D noiseMap;uniform float sim;uniform bool activeStar;
+void main(){
+ vec3 ray=normalize(cameraPosition-p);
+ float h=max(0.,length(cross(p,ray))-1.);
+ float a=atan(-ray.y,ray.x);
+ vec2 coord=vec2(a*2.22817,h*4.-sim*.055);
+ float plume=texture2D(noiseMap,coord).r;
+ float fire=exp(-h*15.)*(.48+.48*plume)+exp(-h*48.)*plume*.65;
+ float burst=0.;
+ if(activeStar){
+  float t=sim*.29;
+  float radius=length(vec2((a-.19+.024*sin(t*.4)+h*.25)/.085,h/(.061+.023*sin(t))));
+  burst=exp(-abs(radius-1.+.13*(plume-.5))*14.)*(.5+.38*sin(t))*(.45+plume);
+ }
+ gl_FragColor=vec4(color*fire+vec3(1.,.48,.2)*burst,1.-smoothstep(.29,.44,h));
+}`,{transparent:true,side:T.BackSide,depthWrite:false,blending:T.AdditiveBlending}),group)
 glow.scale.setScalar(1.45)
 }
 return obj
@@ -422,7 +458,7 @@ async function show(i){
 const id=++token,o=catalog[i]
 waiting=true
 let pic=null
-if(o.style==='photo'){pic=new Image();await new Promise((resolve,reject)=>{pic.onload=resolve;pic.onerror=()=>reject(Error(o.file));pic.src='universe/'+o.file})}
+if(o.style==='photo'){await fetchMap('plate_'+o.file);pic=new Image();await new Promise((resolve,reject)=>{pic.onload=resolve;pic.onerror=()=>reject(Error(o.file));pic.src=assets['plate_'+o.file]})}
 else {
 let maps=i===12?['bh']:i<12?[worlds[i][3]]:[o.file]
 if(neighbors[i])maps.push(neighbors[i][0]);if(i===7||i===20)maps.push('2k_saturn_ring_alpha.png')
@@ -432,8 +468,8 @@ await Promise.all(maps.map(fetchMap))
 if(id!==token)return
 clearVisitors();group.children.forEach(m=>{m.material.dispose();if(m.geometry!==globe)m.geometry.dispose()});group.clear()
 for(let key of Object.keys(cache))if(!key.includes('stars_milky')){cache[key].dispose();delete cache[key]}
-portrait=pic;current=i;angle=0;last=performance.now();stamp=last
-body=i<10?planet(i):i<13?deep(i):pic?null:globeView(i,o)
+field.rotation.set(0,0,0);field.material.opacity=.82;portrait=pic;current=i;angle=0;last=performance.now();stamp=last
+body=i<10?planet(i):i<13?deep(i):pic?plate(pic,i):globeView(i,o)
 if(i===12){body.visible=true;body.material.dispose();body.material=luminousDisk()}
 await visitors(i,id);if(id!==token)return; for(let key of Object.keys(assets))if(!key.includes('stars_milky'))delete assets[key]
 let deadline=performance.now()+20000
@@ -448,8 +484,17 @@ const axis=new V(0,1,0)
 function paint(){
 if(!body){renderer.render(scene,camera);return}body.quaternion.copy(base)
 if(body.material.uniforms?.sim)body.material.uniforms.sim.value=elapsed;
-if(moving(current)&&current!==12){
- body.rotateOnAxis(axis,angle);if(current===0)for(const m of group.children)m.material.uniforms.clock.value=angle/.022
+if(portrait||current===10||current===11){
+ field.rotation.y=.072*Math.sin(elapsed*.062)
+ field.rotation.x=.028*Math.sin(elapsed*.049)
+ field.material.opacity=portrait?.29:.72
+ if(!portrait){
+  body.rotateZ(.064*Math.sin(elapsed*.042))
+  body.scale.setScalar(1.04+.062*Math.sin(elapsed*.055))
+  body.position.x=.052*Math.sin(elapsed*.071)
+ }
+}else if(current!==12){
+ body.rotateOnAxis(axis,angle);if(catalog[current].style==="star")group.children[1].material.uniforms.sim.value=elapsed;if(current===0)for(const m of group.children)m.material.uniforms.clock.value=angle/.022
  // A slow camera glide makes the limb and rings move even on nearly uniform planets.
  const glide=[0,.012,.024,0,.009,.011,.016,.025,.030,.026][current]|| (current===3?0:.014)
  if(glide){
@@ -465,7 +510,7 @@ renderVisitors();renderer.render(scene,camera);frames++
 function loop(t){
 requestAnimationFrame(loop)
 if(paused||!base||waiting||!moving(current)){last=t;return}
-if(t-last<48)return
+if(t-last<(portrait?65:48))return
 elapsed+=Math.min((t-last)/1000,.15)*rate;angle+=Math.min((t-last)/1000,.15)*([.022,.029,-.031,.014,.03,.029,.027,.03,-.033,.032][current]||.026)*rate;last=t;paint()
 if(t-stamp>5000){send('frames '+frames+' '+catalog[current].name+' angle '+angle.toFixed(4));stamp=t}
 }
