@@ -90,7 +90,7 @@ class Orbit : ApplicationContext {
  if(options.Count==0)options=pool.FindAll(j=>!pair.Contains(j));
  if(options.Count==0){pool.Clear();continue;}
  if(motion){
- var rotating=options.FindAll(j=>(j>0&&j<10)||(j>=13&&j<=42));
+ var rotating=options.FindAll(j=>(j>=0&&j<10)||(j>=13&&j<=42));
  if(rotating.Count>0)options=rotating;
  }
  int chosen=options[rng.Next(options.Count)];pool.Remove(chosen);pair.Add(chosen);
@@ -195,8 +195,39 @@ class Orbit : ApplicationContext {
  }catch(Exception e){Log(e.Message);ExitThread();}finally{repairing=false;}
  }
  DateTime start=DateTime.Now;
+ void KeepVisible(){
+ if(panes.Count!=Screen.AllScreens.Length){Repair();return;}
+ if(panes.Exists(p=>!p.ready))return;
+ // Screen coordinates change on docking or switching the primary display.
+ var monitors=new List<Screen>();monitors.Add(Screen.PrimaryScreen);
+ foreach(var s in Screen.AllScreens)if(!s.Primary)monitors.Add(s);
+ if(icons!=IntPtr.Zero){
+ var view=FindWindowEx(parent,IntPtr.Zero,"SHELLDLL_DefView",null);
+ if(view==IntPtr.Zero)return;
+ icons=view;
+ }
+ var back=FindWindowEx(parent,IntPtr.Zero,"WorkerW",null);
+ foreach(var p in panes){
+ if(p.IsDisposed||GetParent(p.Handle)!=parent){Repair();return;}
+ bool covered=false;
+ if(icons!=IntPtr.Zero&&back!=IntPtr.Zero){
+ for(var w=GetWindow(p.Handle,3);w!=IntPtr.Zero;w=GetWindow(w,3)){
+ if(w==back){covered=true;break;}
+ if(w==icons)break;
+ }
+ }
+ var b=monitors[p.id].Bounds;
+ RECT r;bool moved=p.bounds!=b||!GetWindowRect(p.Handle,out r)||r.left!=b.Left||r.top!=b.Top||r.right!=b.Right||r.bottom!=b.Bottom;
+ if(!moved&&!covered)continue;
+ var pt=b.Location;
+ if(!ScreenToClient(parent,ref pt))return;
+ if(!SetWindowPos(p.Handle,icons,pt.X,pt.Y,b.Width,b.Height,0x50)){Repair();return;}
+ p.bounds=b;Log("Restored display "+p.id+" "+b+" static layer "+back+" covered="+covered);
+ }
+ }
  void Update(){
  if(!IsWindow(parent)){Repair();return;}
+ KeepVisible();if(repairing)return;
  if(wakePending){wakePending=false;if(cycle&&(DateTime.Now-lastWake).TotalSeconds>12){lastWake=DateTime.Now;Pick(-1,true);}} if(cycle&&DateTime.Now>=next)Pick();
  var active=GetForegroundWindow();RECT r;GetWindowRect(active,out r);
  foreach(var p in panes){

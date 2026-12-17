@@ -1,0 +1,14 @@
+NASA 3D Resources | https://github.com/nasa/NASA-3D-Resources
+Offline adaptations for Orbitarium. Models repacked with decoded geometry and optimized textures. Some detached components are hidden in the scene. Mission passes are illustrative, including historical encounters. No NASA endorsement is implied.
+
+361  3D Models/International Space Station (ISS) (B)/International Space Station (ISS) (B).glb  https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/International%20Space%20Station%20(ISS)%20(B)/International%20Space%20Station%20(ISS)%20(B).glb
+312  3D Models/Hubble Space Telescope (A)/Hubble Space Telescope (A).glb  https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Hubble%20Space%20Telescope%20(A)/Hubble%20Space%20Telescope%20(A).glb
+412  3D Models/Juno (B)/Juno (B).glb  https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Juno%20(B)/Juno%20(B).glb
+442  3D Models/Lunar Reconnaissance Orbiter (A)/Lunar Reconnaissance Orbiter (A).glb  https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Lunar%20Reconnaissance%20Orbiter%20(A)/Lunar%20Reconnaissance%20Orbiter%20(A).glb
+107  3D Models/Cassini-Huygens (A)/Cassini-Huygens (A) (without Hyugens).glb  https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassini-Huygens%20(A)/Cassini-Huygens%20(A)%20(without%20Hyugens).glb
+448  3D Models/MErcury Surface, Space ENvironment, GEochemistry, and Ranging (MESSENGER)/MErcury Surface, Space ENvironment, GEochemistry, and Ranging (MESSENGER).glb  https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/MErcury%20Surface,%20Space%20ENvironment,%20GEochemistry,%20and%20Ranging%20(MESSENGER)/MErcury%20Surface,%20Space%20ENvironment,%20GEochemistry,%20and%20Ranging%20(MESSENGER).glb
+451  3D Models/Magellan/Magellan.glb  https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Magellan/Magellan.glb
+188  3D Models/Dawn/Dawn.glb  https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Dawn/Dawn.glb
+240  3D Models/Galileo/Galileo.glb  https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Galileo/Galileo.glb
+494  3D Models/Mars Reconnaissance Orbiter (MRO) (C)/Mars Reconnaissance Orbiter (MRO) (C).glb  https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Reconnaissance%20Orbiter%20(MRO)%20(C)/Mars%20Reconnaissance%20Orbiter%20(MRO)%20(C).glb
+744  3D Models/Voyager Probe (B)/Voyager Probe (B).glb  https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Voyager%20Probe%20(B)/Voyager%20Probe%20(B).glb

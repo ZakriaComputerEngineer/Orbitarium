@@ -6,6 +6,12 @@ A Windows live wallpaper engine with **90 destinations**, a separate 3D browser 
 
 ![Earth, Cosmic Cliffs, Saturn, Io, Triangulum and the Cassiopeia A remnant](docs/gallery.jpg)
 
+## New in 1.1.0
+
+Watch auroras and lightning over Earth, wind bands on Jupiter, dust on Mars and volcanic glows on Io. Look for the ISS and Hubble over Earth, Juno at Jupiter and Cassini at Saturn. The live wallpaper includes [11 NASA spacecraft models](credits/Spacecraft.txt) across 27 scenes, plus nearby moons. One spacecraft passes at a time, with quiet gaps. Timing, scale and paths are illustrative and include historical missions. All models load offline.
+
+**Upgrading from 1.0.0?** Exit Orbitarium from the tray, extract the new ZIP into a fresh folder and launch the new executable. Update any Startup shortcut to point to it.
+
 ## Start in three steps
 
 1. Download **Orbitarium-Windows-x64.zip** from the link above. Choose this file under **Assets** on the release page. GitHub's automatic source archives require a build.
@@ -30,7 +36,7 @@ The app opens behind the icons. There is no setup wizard, account, token, subscr
 | Match lock screen to main display | Optional for the current session. Windows receives a still image, which can remain after exit |
 | Exit to static slideshow | Close Orbitarium and reveal your existing Windows background |
 
-**39 destinations move.** The eight planets, moons, dwarf planets, and illustrated exoplanets rotate. The other 51 scenes, including the Sun, stars, galaxies, and nebulae, stay still. Motion and viewing angles are artistic. The shuffle uses different scenes on separate displays, favors rotating worlds at startup and wake, and avoids repeats until the pool is exhausted during normal playback.
+**41 destinations move.** The Sun has animated plasma and prominences. Gas flows around the shadow of Sagittarius A*. The eight planets, moons, dwarf planets, and illustrated exoplanets rotate. The other 49 scenes, including other stars, galaxies, and nebulae, stay still. Motion and viewing angles are artistic. The shuffle uses different scenes on separate displays, favors rotating worlds at startup and wake, and avoids repeats until the pool is exhausted during normal playback.
 
 ### Start automatically, if you want
 

@@ -33,7 +33,16 @@ const inline = value => JSON.stringify(value).replace(/</g,'\\u003c')
 const lib = '<script>'+three+'</script><script>'
 const explorerJS = read('src/explorer.js').replace(/name=>'assets\/'.*?,loader=/,'name=>assets[name],loader=')
 write('Explorer.html',read('src/explorer.tpl').split('<script src')[0]+lib+'const assets='+inline(explorer)+';\n'+explorerJS+'</script></html>')
-write('Universe.html',read('src/desktop.tpl')+lib+'const assets='+inline({[sky]:explorer[sky]})+';\nconst catalog='+inline(catalog)+';\n'+read('src/engine.js')+'</script>')
+fs.mkdirSync(path.join(out, 'flight'), {recursive:true})
+write('flight/loader.js', read('src/loader.js'))
+write('flight/credits.txt', read('credits/Spacecraft.txt'))
+for (const file of fs.readdirSync('media/spacecraft')) {
+  if (!/^\d+\.glb$/.test(file)) continue
+  const id = Number(path.basename(file, '.glb'))
+  const model = fs.readFileSync('media/spacecraft/' + file).toString('base64')
+  write('flight/' + id + '.js', 'missionAsset(' + id + ',"' + model + '")')
+}
+write('Universe.html',read('src/desktop.tpl')+'<script>'+three+'</script><script src="flight/loader.js"></script><script>'+'const assets='+inline({[sky]:explorer[sky]})+';\nconst catalog='+inline(catalog)+';\n'+read('src/engine.js')+'</script>')
 write('universe/Guide.html',read('src/Guide.html'))
 write('universe/Sources.txt',read('credits/Sources.txt'))
 fs.copyFileSync('src/Orbit.ico',path.join(out,'Orbit.ico'))
